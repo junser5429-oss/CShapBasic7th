@@ -1,0 +1,14 @@
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\bin\Debug\net8.0\Cshapbasic.exe
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\bin\Debug\net8.0\Cshapbasic.deps.json
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\bin\Debug\net8.0\Cshapbasic.runtimeconfig.json
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\bin\Debug\net8.0\Cshapbasic.dll
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\bin\Debug\net8.0\Cshapbasic.pdb
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.AssemblyInfoInputs.cache
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.AssemblyInfo.cs
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.csproj.CoreCompileInputs.cache
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.dll
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\refint\Cshapbasic.dll
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.pdb
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.genruntimeconfig.cache
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\ref\Cshapbasic.dll

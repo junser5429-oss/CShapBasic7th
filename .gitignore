@@ -53,3 +53,4 @@ dkms.conf
 
 # debug information files
 *.dwo
+.vs/Cshapbasic/FileContentIndex/2a438cfc-53b3-44d1-9652-0d459b2c7152.vsidx

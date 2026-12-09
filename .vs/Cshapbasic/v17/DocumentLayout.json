@@ -3,6 +3,46 @@
   "WorkspaceRootPath": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E3B037A3-0B78-42EF-9A61-617774EA4D26}|STRUCTURE\\STRUCTURE.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\structure\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3B037A3-0B78-42EF-9A61-617774EA4D26}|STRUCTURE\\STRUCTURE.csproj|solutionrelative:structure\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ED3D293-6D4D-4E4B-B495-48A611A379F7}|Vaidbes\\Vaidbes..csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\vaidbes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ED3D293-6D4D-4E4B-B495-48A611A379F7}|Vaidbes\\Vaidbes..csproj|solutionrelative:vaidbes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBB77A22-8E4E-4548-B8F6-A8981D5C55E4}|Condition\\Condition.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\condition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBB77A22-8E4E-4548-B8F6-A8981D5C55E4}|Condition\\Condition.csproj|solutionrelative:condition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D971F7EF-C351-436A-9FF2-F712A99706D0}|lterator\\lterator.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\lterator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D971F7EF-C351-436A-9FF2-F712A99706D0}|lterator\\lterator.csproj|solutionrelative:lterator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{874F86DA-ACE1-4762-8EAC-1AC17E75BCDF}|Example\\Example.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{874F86DA-ACE1-4762-8EAC-1AC17E75BCDF}|Example\\Example.csproj|solutionrelative:example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF77429B-8B6C-43E4-B5FA-E72FEA7BC655}|MechineMonitor\\MechineMonitor.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\mechinemonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF77429B-8B6C-43E4-B5FA-E72FEA7BC655}|MechineMonitor\\MechineMonitor.csproj|solutionrelative:mechinemonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A40BB02-FA4D-48AE-8357-3D229222E228}|Method\\Method.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A40BB02-FA4D-48AE-8357-3D229222E228}|Method\\Method.csproj|solutionrelative:method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{273E3AFA-B3A8-45A2-AAEB-AD26393F9C65}|RCS\\RCS.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\rcs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{273E3AFA-B3A8-45A2-AAEB-AD26393F9C65}|RCS\\RCS.csproj|solutionrelative:rcs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3B037A3-0B78-42EF-9A61-617774EA4D26}|STRUCTURE\\STRUCTURE.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\structure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3B037A3-0B78-42EF-9A61-617774EA4D26}|STRUCTURE\\STRUCTURE.csproj|solutionrelative:structure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3B037A3-0B78-42EF-9A61-617774EA4D26}|STRUCTURE\\STRUCTURE.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\structure\\stdent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3B037A3-0B78-42EF-9A61-617774EA4D26}|STRUCTURE\\STRUCTURE.csproj|solutionrelative:structure\\stdent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{71958764-0B6D-4967-8132-BCE2513C395F}|Cshapbasic\\Cshapbasic.csproj|c:\\users\\ezen\\desktop\\\uD504\uB85C\uC81D\uD2B8\\cshapbasic\\cshapbasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71958764-0B6D-4967-8132-BCE2513C395F}|Cshapbasic\\Cshapbasic.csproj|solutionrelative:cshapbasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -14,15 +54,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Machine.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\STRUCTURE\\Machine.cs",
+              "RelativeDocumentMoniker": "STRUCTURE\\Machine.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\STRUCTURE\\Machine.cs*",
+              "RelativeToolTip": "STRUCTURE\\Machine.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:12:19.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "STDENT.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\STRUCTURE\\STDENT.cs",
+              "RelativeDocumentMoniker": "STRUCTURE\\STDENT.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\STRUCTURE\\STDENT.cs",
+              "RelativeToolTip": "STRUCTURE\\STDENT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T01:33:38.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\STRUCTURE\\Program.cs",
+              "RelativeDocumentMoniker": "STRUCTURE\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\STRUCTURE\\Program.cs",
+              "RelativeToolTip": "STRUCTURE\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T01:30:06.177Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -30,13 +105,104 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\RCS\\Program.cs",
+              "RelativeDocumentMoniker": "RCS\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\RCS\\Program.cs",
+              "RelativeToolTip": "RCS\\Program.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAYwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T07:36:02.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Method\\Program.cs",
+              "RelativeDocumentMoniker": "Method\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Method\\Program.cs",
+              "RelativeToolTip": "Method\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwC8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T06:48:19.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\MechineMonitor\\Program.cs",
+              "RelativeDocumentMoniker": "MechineMonitor\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\MechineMonitor\\Program.cs",
+              "RelativeToolTip": "MechineMonitor\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T05:53:32.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Example\\Program.cs",
+              "RelativeDocumentMoniker": "Example\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Example\\Program.cs",
+              "RelativeToolTip": "Example\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwDYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:37:46.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\lterator\\Program.cs",
+              "RelativeDocumentMoniker": "lterator\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\lterator\\Program.cs",
+              "RelativeToolTip": "lterator\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:29:02.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Condition\\Program.cs",
+              "RelativeDocumentMoniker": "Condition\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Condition\\Program.cs",
+              "RelativeToolTip": "Condition\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:35:33.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Vaidbes\\Program.cs",
+              "RelativeDocumentMoniker": "Vaidbes\\Program.cs",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Vaidbes\\Program.cs",
+              "RelativeToolTip": "Vaidbes\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T06:34:31.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Cshapbasic\\Program.cs",
               "RelativeDocumentMoniker": "Cshapbasic\\Program.cs",
-              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Cshapbasic\\Program.cs*",
-              "RelativeToolTip": "Cshapbasic\\Program.cs*",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAwwA0AAAAKAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ezen\\Desktop\\\uD504\uB85C\uC81D\uD2B8\\Cshapbasic\\Cshapbasic\\Program.cs",
+              "RelativeToolTip": "Cshapbasic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T04:42:43.927Z",
               "EditorCaption": ""

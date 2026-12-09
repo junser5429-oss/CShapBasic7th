@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cshapbasic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ac62b92f6e04a3645a34c6e95372e32cf183b47")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cshapbasic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cshapbasic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

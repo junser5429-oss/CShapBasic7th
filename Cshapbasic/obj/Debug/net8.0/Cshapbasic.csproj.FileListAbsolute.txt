@@ -12,3 +12,4 @@ C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\refint
 C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.pdb
 C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.genruntimeconfig.cache
 C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\ref\Cshapbasic.dll
+C:\Users\ezen\Desktop\프로젝트\Cshapbasic\Cshapbasic\obj\Debug\net8.0\Cshapbasic.sourcelink.json
